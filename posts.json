@@ -1,5 +1,13 @@
 [
   {
+    "id": "hbzcno1t",
+    "created": "2026-12-07T09:05:00.000Z",
+    "media": [],
+    "title": "nieuwe regels voor beobank en de POC",
+    "body": "Deze week hebben we nieuwe regels voor Beobank geïmplementeerd, zodat we de proof of concept (POC) kunnen presenteren.\n\nHet volgende deel is testen: we gaan cases doorlopen en de data controleren die onze AI agent Herman teruggeeft. Op basis van die resultaten moeten we de regels bijsturen tot de uitkomsten kloppen.\n\nDat nakijken is minstens even belangrijk als het bouwen zelf. Een POC is pas overtuigend als de cijfers die Herman levert ook echt juist zijn.",
+    "updated": "2026-12-07T09:05:00.000Z"
+  },
+  {
     "id": "mwqg9vhc",
     "created": "2026-11-21T13:35:00.000Z",
     "media": [],
